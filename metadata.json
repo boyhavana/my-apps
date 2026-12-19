@@ -1,0 +1,6 @@
+{
+  "name": "OrdenaIA",
+  "description": "Organizador inteligente de archivos para Windows con detección de duplicados exactos y visuales, identificación por IA, búsqueda de referencias en internet e integración con el Explorador de Windows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,103 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas: var(--ui-canvas);
+  --color-surface: var(--ui-surface);
+  --color-surface-subtle: var(--ui-surface-subtle);
+  --color-surface-hover: var(--ui-surface-hover);
+  --color-ink: var(--ui-ink);
+  --color-ink-muted: var(--ui-ink-muted);
+  --color-ink-subtle: var(--ui-ink-subtle);
+  --color-line: var(--ui-line);
+  --color-line-soft: var(--ui-line-soft);
+  --color-accent: var(--ui-accent);
+  --color-accent-hover: var(--ui-accent-hover);
+  --color-accent-soft: var(--ui-accent-soft);
+  --color-ok: var(--ui-ok);
+  --color-ok-soft: var(--ui-ok-soft);
+  --color-warn: var(--ui-warn);
+  --color-warn-soft: var(--ui-warn-soft);
+  --color-danger: var(--ui-danger);
+  --color-danger-soft: var(--ui-danger-soft);
+  --color-danger-border: var(--ui-danger-border);
+}
+
+:root {
+  color-scheme: light;
+  --ui-canvas: #F6F7F9;
+  --ui-surface: #FFFFFF;
+  --ui-surface-subtle: #F0F2F5;
+  --ui-surface-hover: #F8FAFC;
+  --ui-ink: #0F172A;
+  --ui-ink-muted: #475569;
+  --ui-ink-subtle: #64748B;
+  --ui-line: #E2E8F0;
+  --ui-line-soft: #F1F5F9;
+  --ui-accent: #0067C0;
+  --ui-accent-hover: #00559E;
+  --ui-accent-soft: #EBF3FB;
+  --ui-ok: #15803D;
+  --ui-ok-soft: #F0FDF4;
+  --ui-warn: #B45309;
+  --ui-warn-soft: #FFFBEB;
+  --ui-danger: #B91C1C;
+  --ui-danger-soft: #FEF2F2;
+  --ui-danger-border: #FECACA;
+}
+
+.dark {
+  color-scheme: dark;
+  --ui-canvas: #0B1120;
+  --ui-surface: #111827;
+  --ui-surface-subtle: #1E293B;
+  --ui-surface-hover: #172033;
+  --ui-ink: #F1F5F9;
+  --ui-ink-muted: #CBD5E1;
+  --ui-ink-subtle: #94A3B8;
+  --ui-line: #1E293B;
+  --ui-line-soft: #172033;
+  --ui-accent: #4DA3FF;
+  --ui-accent-hover: #70B6FF;
+  --ui-accent-soft: #172B47;
+  --ui-ok: #4ADE80;
+  --ui-ok-soft: #0F291E;
+  --ui-warn: #FBBF24;
+  --ui-warn-soft: #2B2110;
+  --ui-danger: #F87171;
+  --ui-danger-soft: #2F1619;
+  --ui-danger-border: #5C262C;
+}
+
+@layer base {
+  html, body {
+    font-family: var(--font-sans);
+    background-color: var(--ui-canvas);
+    color: var(--ui-ink);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  button, a, select, input, textarea {
+    outline-color: var(--ui-accent);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
